@@ -22,7 +22,7 @@ This project audits **32 unique US transactions** across **6 Pear Media Products
 | **Net Ledger Variance** | **+$5,403.99** | `decisions - recon` (upstream higher than downstream) |
 | **Highest-Risk Product** | **Pear Cash** | 6 of 10 exceptions (**60%**) · **$6,095.00** exposure (**99.5%** of total) |
 
-![alt text](reconciliation_dashboard.png)
+[](reconciliation_dashboard.png)
 
 ---
 
@@ -115,4 +115,4 @@ Project 1 - Reconciliation/
     ├── reconciliation_status_summary.csv      # Aggregated KPIs by reconciliation status
     └── product_mismatch_summary.csv           # Product-level risk ranking & benchmarks
 ```
-# Pear-Media-Reconciliation-Analysis
+
